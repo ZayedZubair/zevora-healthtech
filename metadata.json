@@ -1,0 +1,6 @@
+{
+  "name": "ZEVORA",
+  "description": "ZEVORA – Smart Digital Health Record Management Platform. Your complete medical history, organized in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
